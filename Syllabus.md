@@ -38,7 +38,7 @@ There are no required textbooks for this course (a few books will be recommended
 
 Over-ear headphones:
 
-Recommendation: Sony MDR7506 (~$90) or AKG K240 (~$60)
+Recommendation: Sony MDR7506 (around $90) or AKG K240 (around $60)
 
 Microphone (optional):
 
