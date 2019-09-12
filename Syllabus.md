@@ -168,8 +168,8 @@ Frequency Content & FFT
 Samples, sample prep, and loops
 Sound Quality & File Compressions
 EQ & Basics of Digital Signal Processing
+
 Assignment
-Reading - Seeing Circles Signs & Signals: “Sines & Sampling”;
 Sound Collage - Create a 3-5 minute “story” (whatever that means to you) using samples sourced from the Audio for Digital Games Library or Freesound.org.  Experiment with different sample rates, bit depths, and sculpting using filters and EQ.
 
 Week 3 - Basics of Digital Audio Part 3
