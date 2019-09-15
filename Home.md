@@ -8,6 +8,7 @@ If there are ever some interesting audio links, books, podcasts, how-to's, and o
 Designing sound is probably the most comprehensive one that I've read, and is interesting for the examples written in Pure Data.  Game Sound (Collins) is good for history of game audio, especially music.
 
 Collins, Karen.  Game Sound.
+
 Farnell, Andy.  Designing Sound.
 
 
