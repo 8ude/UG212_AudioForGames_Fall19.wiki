@@ -8,5 +8,4 @@
 
 [WEEK 5 - AUDIO EFFECTS AND DYNAMICS PROCESSING](https://docs.google.com/presentation/d/11gDlnkVFpI8dLR6_y7UitE3KKcOwNdo1jOK3UKa_deo/edit?usp=sharing)
 
-[WEEK 13 - VOICE OVER]
-(https://docs.google.com/presentation/d/1uBbpCVC1f2st7MCskb3nmef6VjD3mO7SJxjki7k8abo/edit?usp=sharing)
+[WEEK 13 - VOICE OVER](https://docs.google.com/presentation/d/1uBbpCVC1f2st7MCskb3nmef6VjD3mO7SJxjki7k8abo/edit?usp=sharing)
