@@ -9,3 +9,5 @@
 [WEEK 5 - AUDIO EFFECTS AND DYNAMICS PROCESSING](https://docs.google.com/presentation/d/11gDlnkVFpI8dLR6_y7UitE3KKcOwNdo1jOK3UKa_deo/edit?usp=sharing)
 
 [WEEK 13 - VOICE OVER](https://docs.google.com/presentation/d/1uBbpCVC1f2st7MCskb3nmef6VjD3mO7SJxjki7k8abo/edit?usp=sharing)
+
+Also, [HERE](https://drive.google.com/open?id=1iq-Pqot63GGii3Ol3hdlqiDDOvAFhrF5) is the Reaper project that I used to edit and process our Voice Over.
