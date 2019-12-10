@@ -11,3 +11,5 @@
 [WEEK 13 - VOICE OVER](https://docs.google.com/presentation/d/1uBbpCVC1f2st7MCskb3nmef6VjD3mO7SJxjki7k8abo/edit?usp=sharing)
 
 Also, [HERE](https://drive.google.com/open?id=1iq-Pqot63GGii3Ol3hdlqiDDOvAFhrF5) is the Reaper project that I used to edit and process our Voice Over.
+
+[WEEK 14 - AUDIO ADJECTIVES](https://docs.google.com/presentation/d/14rUsbrfbOsPWm7sgHxMut8DvTQ6BCQh2Ac0Fw1v3js4/edit?usp=sharing)
