@@ -22,3 +22,5 @@ Designing sound is probably the most comprehensive one that I've read, and is in
 [Audio of GTA V](https://www.youtube.com/watch?v=L4GuM15QOFE) - very technical/programming heavy, but interesting to see their custom-made tools.
 
 [Playlist of GDC Audio Talks](https://www.youtube.com/watch?v=jVac5IFXpFo&list=PLgcjKJC9_js9hpkYKGRmAv5o2Nc0hwB_l) - Not sure if this has been updated with 2019 GDC talks
+
+[Audio Bootcamp talk about mixing](https://www.gdcvault.com/play/1020784/Audio-Bootcamp-Mixing) - it's a pretty succinct reference of what mixing is, why it's important, and a few techniques on how to achieve good mixes
